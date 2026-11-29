@@ -1,0 +1,14 @@
+{
+  "user": {
+    "username": "Brandon L.",
+    "profileImage": "https://ui-avatars.com/api/?name=BL&background=18181b&color=ffffff&rounded=true&size=256&format=png",
+    "socialNetwork": "other",
+    "socialLink": "@privado"
+  },
+  "words": [
+    { "id": 1, "en": "quiet", "es": "tranquilo" },
+    { "id": 2, "en": "soft", "es": "suave" },
+    { "id": 3, "en": "heavy", "es": "pesado" },
+    { "id": 4, "en": "fresh", "es": "fresco" }
+  ]
+}

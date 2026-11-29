@@ -1,0 +1,65 @@
+{
+  "user": {
+    "username": "Brandon L.",
+    "profileImage": "https://ui-avatars.com/api/?name=BL&background=18181b&color=ffffff&rounded=true&size=256&format=png",
+    "socialNetwork": "other",
+    "socialLink": "@privado"
+  },
+  "topics": [
+    {
+      "topic": "adjectives",
+      "questions": [
+        {
+          "question": "Which word completes the sentence? 'The blanket feels _____ against my skin.'",
+          "options": [
+            "soft",
+            "softly",
+            "softness",
+            "soften"
+          ],
+          "answer": "soft"
+        },
+        {
+          "question": "In the sentence 'A quiet library helps me focus,' which word describes the library?",
+          "options": [
+            "quiet",
+            "library",
+            "helps",
+            "focus"
+          ],
+          "answer": "quiet"
+        },
+        {
+          "question": "Choose the comparative adjective: 'Today is _____ than yesterday.'",
+          "options": [
+            "cold",
+            "colder",
+            "coldest",
+            "coldly"
+          ],
+          "answer": "colder"
+        },
+        {
+          "question": "Complete the sentence with the superlative adjective: 'This is the _____ path through the forest.'",
+          "options": [
+            "narrow",
+            "narrower",
+            "narrowest",
+            "narrowly"
+          ],
+          "answer": "narrowest"
+        },
+        {
+          "question": "Which word is the adjective in 'We bought a fresh loaf this morning'?",
+          "options": [
+            "bought",
+            "fresh",
+            "loaf",
+            "morning"
+          ],
+          "answer": "fresh"
+        }
+      ]
+    }
+  ]
+}
